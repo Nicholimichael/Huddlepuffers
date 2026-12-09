@@ -1,86 +1,86 @@
 {
-  "generated_for_snapshot": "2026-12-06",
-  "state_of_league": "isaacimel bounced back to a stunning 11-1 while scoring the LEAST of the top four at 2,531.11 — the schedule-luck cheat code is still active. Nmhochstedler (9-3) is the real points king at a league-best 2,607.90 for with a monster 3,169.12 ceiling, tied in the loss column with chochstedler (9-3, 2,507.24) but owning the top dynasty value at 1,517.6. colsheske (10-2) owns the best starters at 661.1, aigo100 (6-6) is now the ONLY team sitting at exactly .500, and the basement is still a crime scene: mmmatlock is a flawless 0-12 with a league-low 1,474.47 for.",
+  "generated_for_snapshot": "2026-12-13",
+  "state_of_league": "isaacimel and colsheske are deadlocked at 11-2 up top, but it's a mirage: isaacimel's 2,720.27 for leans on the league's stingiest 2,290.24 against, while colsheske actually owns the best starters (702.3) and top dynasty (1,486.9). The real points king remains Nmhochstedler (10-3), who's scored a league-best 2,800.92 with a monster 3,391.83 ceiling yet sits a game back. chochstedler (9-4) rounds out the contenders, aigo100 and thedukestill are knotted at 6-7 fighting for the last playoff air, and the basement is a biohazard — mmmatlock is a spotless 0-13 with a league-low 1,598.98 for.",
   "teams": {
     "isaacimel": {
-      "nickname_friendly": "ELITE AGAIN",
-      "blurb_friendly": "11-1 with a league-stingiest 2,097.22 against — one loss all year is a fortress nobody else can touch.",
-      "nickname_spicy": "SCHEDULE THIEF",
-      "blurb_spicy": "11-1 but your 2,531.11 for is STILL the lowest of the top four, and Nmhochstedler outscores you by 76 real points while sitting two games back — the heist rolls on.",
-      "nickname": "SCHEDULE THIEF",
-      "blurb": "11-1 but your 2,531.11 for is STILL the lowest of the top four, and Nmhochstedler outscores you by 76 real points while sitting two games back — the heist rolls on."
+      "nickname_friendly": "FORTRESS DEFENSE",
+      "blurb_friendly": "11-2 with a league-best 2,290.24 against — nobody scores on you, and that's a title formula.",
+      "nickname_spicy": "LUCK MERCHANT",
+      "blurb_spicy": "11-2 but your 2,720.27 for trails Nmhochstedler by 80 points while he sits a game BEHIND you — the schedule is still doing the heavy lifting.",
+      "nickname": "LUCK MERCHANT",
+      "blurb": "11-2 but your 2,720.27 for trails Nmhochstedler by 80 points while he sits a game BEHIND you — the schedule is still doing the heavy lifting."
     },
     "colsheske": {
-      "nickname_friendly": "SHARPEST LINEUP",
-      "blurb_friendly": "10-2 with the league's best starters at 661.1 and a tidy 1,963.34 against — the most lethal actual lineup in the building.",
-      "nickname_spicy": "CEILING BURNER",
-      "blurb_spicy": "10-2 but 3,035.40 ppts against 2,416.77 scored means 619 points incinerated — exactly why you're chasing isaacimel instead of leading him.",
-      "nickname": "CEILING BURNER",
-      "blurb": "10-2 but 3,035.40 ppts against 2,416.77 scored means 619 points incinerated — exactly why you're chasing isaacimel instead of leading him."
+      "nickname_friendly": "COMPLETE TEAM",
+      "blurb_friendly": "11-2 with the league's best starters (702.3) AND top dynasty (1,486.9) — the most well-built roster in the house.",
+      "nickname_spicy": "CEILING ARSONIST",
+      "blurb_spicy": "11-2 but 3,286.66 ppts against 2,651.43 scored is 635 points torched on your bench — the most-wasted ceiling of the contenders.",
+      "nickname": "CEILING ARSONIST",
+      "blurb": "11-2 but 3,286.66 ppts against 2,651.43 scored is 635 points torched on your bench — the most-wasted ceiling of the contenders."
     },
     "Nmhochstedler": {
       "nickname_friendly": "POINTS KING",
-      "blurb_friendly": "9-3 and the league's top scorer at 2,607.90 with a monstrous 3,169.12 ceiling and the richest dynasty at 1,517.6 — the best roster by every raw number.",
-      "nickname_spicy": "BENCH HOARDER",
-      "blurb_spicy": "9-3 but a league-high 3,169.12 ppts against 2,607.90 scored means 561 points rotting on your bench, and your 629.8 starters trail both colsheske and chochstedler despite all that hoarding.",
-      "nickname": "BENCH HOARDER",
-      "blurb": "9-3 but a league-high 3,169.12 ppts against 2,607.90 scored means 561 points rotting on your bench, and your 629.8 starters trail both colsheske and chochstedler despite all that hoarding."
+      "blurb_friendly": "10-3 and the league's top scorer at 2,800.92 with a towering 3,391.83 ceiling — the best raw output in the building.",
+      "nickname_spicy": "BENCH LANDFILL",
+      "blurb_spicy": "10-3 with a league-high 3,391.83 ppts but only 2,800.92 scored — 591 points rotting on your bench is the exact reason you're chasing two 11-win teams instead of leading them.",
+      "nickname": "BENCH LANDFILL",
+      "blurb": "10-3 with a league-high 3,391.83 ppts but only 2,800.92 scored — 591 points rotting on your bench is the exact reason you're chasing two 11-win teams instead of leading them."
     },
     "chochstedler": {
-      "nickname_friendly": "REAL FIREPOWER",
-      "blurb_friendly": "9-3 with 2,507.24 for and the league's second-best starters at 640.7 — the raw talent is sitting right in the top tier where it belongs.",
-      "nickname_spicy": "STRANDED TALENT",
-      "blurb_spicy": "9-3 with a huge 3,078.37 ppts but only 2,507.24 scored — 571 points marooned, and that gap is the only thing keeping you off colsheske's 10-win pace.",
-      "nickname": "STRANDED TALENT",
-      "blurb": "9-3 with a huge 3,078.37 ppts but only 2,507.24 scored — 571 points marooned, and that gap is the only thing keeping you off colsheske's 10-win pace."
+      "nickname_friendly": "QUIET CONTENDER",
+      "blurb_friendly": "9-4 with 2,690.12 for and a healthy 3,316.29 ceiling — still firmly in the top four with real pop left.",
+      "nickname_spicy": "LINEUP MISFIRE",
+      "blurb_spicy": "9-4 but your 561.0 starters are the worst of ANY winning team, and that 3,316.29 ppts says the roster's fine — you're the one setting it wrong.",
+      "nickname": "LINEUP MISFIRE",
+      "blurb": "9-4 but your 561.0 starters are the worst of ANY winning team, and that 3,316.29 ppts says the roster's fine — you're the one setting it wrong."
     },
     "aigo100": {
-      "nickname_friendly": "DEAD EVEN",
-      "blurb_friendly": "6-6 with the league's best starters outside the top four at 689.7 — the lean 31-man roster punches at the exact weight it should.",
-      "nickname_spicy": "SLIPPING OUT",
-      "blurb_spicy": "6-6 and no longer above water, with the smallest dynasty of any non-basement team (1,299.1) and 2,225.55 against — one more loss and you're swimming in the bottom half.",
-      "nickname": "SLIPPING OUT",
-      "blurb": "6-6 and no longer above water, with the smallest dynasty of any non-basement team (1,299.1) and 2,225.55 against — one more loss and you're swimming in the bottom half."
-    },
-    "Swerve33": {
-      "nickname_friendly": "STILL FIGHTING",
-      "blurb_friendly": "5-7 off just 546.9 starters — you keep stealing wins out of one of the thinnest lineups in the house.",
-      "nickname_spicy": "EMPTY CUPBOARD",
-      "blurb_spicy": "5-7 with the worst dynasty in the league (1,071.6), a feeble 2,097.70 for, and a brutal 2,299.27 against — five wins already outran what the value board allows.",
-      "nickname": "EMPTY CUPBOARD",
-      "blurb": "5-7 with the worst dynasty in the league (1,071.6), a feeble 2,097.70 for, and a brutal 2,299.27 against — five wins already outran what the value board allows."
+      "nickname_friendly": "STARTER SURGE",
+      "blurb_friendly": "6-7 with the best starters outside the top three (689.5) on a lean 31-man roster — the bubble team with the sharpest actual lineup.",
+      "nickname_spicy": "BUBBLE SINKING",
+      "blurb_spicy": "6-7, under water, with the smallest dynasty of any playoff hopeful (1,299.4) and 2,403.11 against — one more loss and this season's a goner.",
+      "nickname": "BUBBLE SINKING",
+      "blurb": "6-7, under water, with the smallest dynasty of any playoff hopeful (1,299.4) and 2,403.11 against — one more loss and this season's a goner."
     },
     "thedukestill": {
-      "nickname_friendly": "SCRAP MERCHANT",
-      "blurb_friendly": "5-7 with a near-even 2,004.19 for to 2,152.21 against — you grind out exactly the games you're built to steal.",
-      "nickname_spicy": "LOW VOLTAGE",
-      "blurb_spicy": "5-7 with a league-low 2,359.26 ppts and just 2,004.19 scored — you have the dimmest ceiling of anyone not in the basement, and it shows.",
-      "nickname": "LOW VOLTAGE",
-      "blurb": "5-7 with a league-low 2,359.26 ppts and just 2,004.19 scored — you have the dimmest ceiling of anyone not in the basement, and it shows."
+      "nickname_friendly": "GRINDER",
+      "blurb_friendly": "6-7 off a league-low 2,571.74 ceiling — stealing playoff-relevant games with the thinnest ammo in contention.",
+      "nickname_spicy": "DIM BULB",
+      "blurb_spicy": "6-7 with a league-worst 2,571.74 ppts and just 2,181.75 scored — you're .500 purely on vibes, because the firepower simply isn't there.",
+      "nickname": "DIM BULB",
+      "blurb": "6-7 with a league-worst 2,571.74 ppts and just 2,181.75 scored — you're .500 purely on vibes, because the firepower simply isn't there."
+    },
+    "Swerve33": {
+      "nickname_friendly": "OVERACHIEVER",
+      "blurb_friendly": "5-8 off the league's second-worst dynasty (1,105.9) — you've wrung more wins out of less value than the board says is possible.",
+      "nickname_spicy": "BARE PANTRY",
+      "blurb_spicy": "5-8 with a worst-in-league 529.0 starters, a feeble 2,285.1 for, and a brutal 2,494.79 against — the five wins are a glitch, not a trend.",
+      "nickname": "BARE PANTRY",
+      "blurb": "5-8 with a worst-in-league 529.0 starters, a feeble 2,285.1 for, and a brutal 2,494.79 against — the five wins are a glitch, not a trend."
     },
     "SpeedwayJesus": {
-      "nickname_friendly": "FIREPOWER CAGED",
-      "blurb_friendly": "3-9 but a 2,568.48 ppts proves the firepower's real — set the right lineup and this record flips fast.",
+      "nickname_friendly": "TALENT TRAPPED",
+      "blurb_friendly": "4-9 but a 2,795.98 ceiling proves the firepower's real — set the lineup right and this record lies about you.",
       "nickname_spicy": "SELF SABOTAGE",
-      "blurb_spicy": "3-9 with just 1,976.66 scored against 2,568.48 ppts — a league-worst 592 points buried on your bench, plus a ghastly 2,344.27 against to seal it.",
+      "blurb_spicy": "4-9 with just 2,172.18 scored against a 2,795.98 ceiling — 624 points buried on your bench, the worst waste in the league, plus a ghastly 2,531.67 against.",
       "nickname": "SELF SABOTAGE",
-      "blurb": "3-9 with just 1,976.66 scored against 2,568.48 ppts — a league-worst 592 points buried on your bench, plus a ghastly 2,344.27 against to seal it."
+      "blurb": "4-9 with just 2,172.18 scored against a 2,795.98 ceiling — 624 points buried on your bench, the worst waste in the league, plus a ghastly 2,531.67 against."
     },
     "Forshey11": {
-      "nickname_friendly": "KEEPS SWINGING",
-      "blurb_friendly": "2-10 and still scrapping on just 1,865.92 for — you keep throwing hands at teams carrying far more value.",
+      "nickname_friendly": "STILL SWINGING",
+      "blurb_friendly": "3-10 and grabbed a win since last week on a league-thin 1,997.56 for — you keep punching above a cruel value gap.",
       "nickname_spicy": "SINKING HULL",
-      "blurb_spicy": "2-10 with 1,865.92 for, a nasty 2,230.27 against, and league-worst starters at 481.7 — your lineup digs the hole faster than you can climb out.",
+      "blurb_spicy": "3-10 with 1,997.56 for and second-worst starters at 443.6 — the lineup bails water slower than the season floods it.",
       "nickname": "SINKING HULL",
-      "blurb": "2-10 with 1,865.92 for, a nasty 2,230.27 against, and league-worst starters at 481.7 — your lineup digs the hole faster than you can climb out."
+      "blurb": "3-10 with 1,997.56 for and second-worst starters at 443.6 — the lineup bails water slower than the season floods it."
     },
     "mmmatlock": {
-      "nickname_friendly": "ONLY UPWARD",
-      "blurb_friendly": "0-12 and buried, but a floor this low at 1,474.47 for has nowhere to go but up — one healthy run lifts it fast.",
-      "nickname_spicy": "WINLESS WASTELAND",
-      "blurb_spicy": "0-12 and dead last everywhere: a league-worst 1,474.47 for, 1,839.70 ppts, a grotesque 2,291.04 against, and the worst dynasty at 958.1 — flawlessly, historically bad.",
-      "nickname": "WINLESS WASTELAND",
-      "blurb": "0-12 and dead last everywhere: a league-worst 1,474.47 for, 1,839.70 ppts, a grotesque 2,291.04 against, and the worst dynasty at 958.1 — flawlessly, historically bad."
+      "nickname_friendly": "NOWHERE BUT UP",
+      "blurb_friendly": "0-13 and buried, but a 1,598.98 floor this low has only one direction left to travel.",
+      "nickname_spicy": "PERFECT DISASTER",
+      "blurb_spicy": "0-13 and last in everything that matters: a league-low 1,598.98 for, a floor-scraping 1,979.01 ceiling, worst dynasty at 1,015.9 — historically, flawlessly winless.",
+      "nickname": "PERFECT DISASTER",
+      "blurb": "0-13 and last in everything that matters: a league-low 1,598.98 for, a floor-scraping 1,979.01 ceiling, worst dynasty at 1,015.9 — historically, flawlessly winless."
     }
   },
   "_comment": "AI personality copy for the Huddlepuffers redesign, auto-generated weekly by scripts/generate_labels.py from that week's numbers. Hand-edit freely; the next run will overwrite."
